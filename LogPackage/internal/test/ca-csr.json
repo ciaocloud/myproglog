@@ -1,0 +1,16 @@
+{
+  "CN": "My Awesome CA",
+  "key": {
+    "algo": "rsa",
+    "size": 2048
+  },
+  "names": [
+    {
+      "C": "US",
+      "L": "Santa Clara",
+      "ST": "CA",
+      "O": "Splunk",
+      "OU": "Ingest Processor"
+    }
+  ]
+}
